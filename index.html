@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shahid Al Parvez Malik — IT Infrastructure &amp; Service Delivery</title>
+<meta name="description" content="Senior IT Infrastructure and Service Delivery Manager. 20+ years across Ukraine, the United Kingdom, Bangladesh and Canada. Available to relocate to Europe.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+/* Palette taken from the SAPM monogram: navy and steel grey, on white. */
+:root{--navy:#001E45;--blue:#003A75;--steel:#55585E;--silver:#9DAABC;--mist:#F1F3F6;--white:#fff;--ink:#14213A;
+  --rule:#D5DAE2;--pad:clamp(22px,6vw,96px);--serif:"Newsreader",Georgia,serif;--sans:"Archivo",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--white);color:var(--ink);font:400 17px/1.7 var(--sans)}
+img{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+h1,h2,h3{font-family:var(--serif);font-weight:450;color:var(--navy);text-wrap:balance}
+h1{font-size:clamp(46px,5.2vw,86px);line-height:1.06;letter-spacing:-.018em;font-optical-sizing:auto}
+h2{font-size:clamp(36px,3.9vw,60px);line-height:1.1;letter-spacing:-.012em}
+h3{font-size:clamp(22px,1.8vw,27px);line-height:1.22}
+.label{font:600 11.5px/1.6 var(--sans);text-transform:uppercase;letter-spacing:.14em}
+figcaption{font:400 13px/1.55 var(--sans);color:var(--steel)}
+
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;padding:12px var(--pad);gap:24px}
+.brand{display:flex;align-items:center;gap:16px;text-decoration:none}
+.brand img{height:58px;width:auto}
+.brand span{border-left:1px solid var(--rule);padding-left:16px;font:600 13px/1.5 var(--sans);text-transform:uppercase;letter-spacing:.13em;color:var(--navy)}
+.brand small{display:block;font:400 12px/1.5 var(--sans);letter-spacing:.02em;text-transform:none;color:var(--steel)}
+.top nav{display:flex;align-items:center;gap:34px;font-size:14.5px;font-weight:500}
+.top nav a{text-decoration:none;color:var(--steel)}
+.top nav a:hover{color:var(--navy);text-decoration:underline;text-underline-offset:8px}
+.btn,.top nav a.btn{display:inline-block;background:var(--navy);color:var(--white);text-decoration:none;padding:13px 26px;font:600 14px/1.3 var(--sans);letter-spacing:.02em;border:1px solid var(--navy)}
+.top nav a.btn:hover,.btn:hover{background:var(--blue);color:var(--white);text-decoration:none}
+
+.hero{display:grid;grid-template-columns:7fr 5fr;background:var(--navy);min-height:clamp(540px,calc(100svh - 190px),760px)}
+.hero-copy{padding:clamp(48px,5vw,88px) var(--pad);display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;isolation:isolate}
+.hero-copy .mark{position:absolute;right:-9%;bottom:-16%;width:68%;opacity:.07;z-index:-1;pointer-events:none}
+.hero h1{color:var(--white)}
+.hero .role{margin-top:28px;padding-top:22px;border-top:1px solid rgba(157,170,188,.5);font:600 15px/1.65 var(--sans);color:var(--white);max-width:36em}
+.hero .intro{margin-top:8px;color:#C3CCDA;max-width:36em}
+.actions{display:flex;flex-wrap:wrap;gap:26px;align-items:center;margin-top:32px}
+.hero .btn{background:var(--white);color:var(--navy);border-color:var(--white)}
+.hero .btn:hover{background:var(--silver);border-color:var(--silver)}
+.link{font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:1px;white-space:nowrap}
+.hero .link{color:var(--white)}
+.hero figure{position:relative;min-height:440px}
+.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+
+.strip{display:grid;grid-template-columns:repeat(4,1fr);background:var(--mist);border-bottom:1px solid var(--rule);padding:0 var(--pad)}
+.strip div{padding:22px 28px;border-left:1px solid var(--rule)}
+.strip div:first-child{border-left:0;padding-left:0}
+.strip dt{color:var(--steel)}
+.strip dd{font:500 18px/1.4 var(--serif);color:var(--navy);margin-top:6px}
+
+section{padding:clamp(76px,9vw,136px) var(--pad)}
+
+.profile{display:grid;grid-template-columns:6fr 5fr;gap:clamp(40px,7vw,120px);align-items:center}
+.profile .text p{margin-top:20px;color:var(--steel)}
+.profile .text p.lead{font:400 clamp(21px,1.8vw,26px)/1.5 var(--serif);color:var(--ink);margin-top:30px}
+.profile .side img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 40%}
+.profile .side figcaption{margin-top:12px;padding-left:16px;border-left:2px solid var(--navy)}
+
+.work{background:var(--mist)}
+.work table{width:100%;border-collapse:collapse;margin-top:48px;border-top:1px solid var(--navy)}
+.work tr{border-bottom:1px solid var(--rule)}
+.work th,.work td{text-align:left;vertical-align:top;padding:30px 28px 30px 0}
+.work th{width:30%;font:500 clamp(22px,1.8vw,27px)/1.25 var(--serif);color:var(--navy)}
+.work td.t{width:28%;padding-right:0;font-size:13.5px;line-height:1.9;color:var(--steel)}
+
+.field-head,.proof-head{display:grid;grid-template-columns:6fr 5fr;gap:40px;align-items:end;margin-bottom:56px}
+.field-head p,.proof-head p{color:var(--steel);max-width:34em}
+.shots{display:grid;grid-template-columns:repeat(12,1fr);gap:48px 28px;align-items:start}
+.shots img{width:100%;object-fit:cover}
+.shots figcaption{margin-top:12px;padding-top:12px;border-top:1px solid var(--rule)}
+.shots figcaption b{display:none}
+.s1,.s2{grid-column:span 6}
+.s3,.s4,.s5,.s6{grid-column:span 3}
+.s1 img,.s2 img{aspect-ratio:4/3}
+.s2 img{object-position:50% 28%}
+.s3 img,.s4 img,.s5 img,.s6 img{aspect-ratio:1/1}
+
+.career{background:var(--navy);color:#C3CCDA}
+.career h2{color:var(--white)}
+.line{position:relative;margin-top:72px}
+.fibre{position:absolute;left:calc(26% - 1px);top:0;bottom:0;width:2px;background:rgba(157,170,188,.25)}
+.fibre i{position:absolute;inset:0;background:linear-gradient(#fff,var(--silver));transform-origin:top;transform:scaleY(var(--p,1))}
+.job{display:grid;grid-template-columns:26% 1fr;position:relative;padding-bottom:62px}
+.job .when{padding-right:40px;text-align:right}
+.job .when .label{display:block;color:var(--silver)}
+.job .where{font:400 clamp(28px,3vw,46px)/1.15 var(--serif);color:var(--white);margin-top:4px}
+.job .body{padding-left:56px;max-width:780px}
+.job .body::before{content:"";position:absolute;left:calc(26% - 7px);top:9px;width:14px;height:14px;border-radius:50%;background:var(--navy);border:2px solid var(--silver);transition:background .2s}
+.job.lit .body::before{background:var(--white);border-color:var(--white)}
+.job h3{color:var(--white)}
+.job .org{font-size:13.5px;line-height:1.6;color:var(--silver);margin:6px 0 12px}
+.job.small{padding-bottom:46px}
+.job.small h3{font-size:21px}
+.job.next{padding-bottom:0}
+.job.next .body{border:1px solid rgba(157,170,188,.55);margin-left:56px;padding:26px 30px 30px}
+.job.next .body::before{top:36px;border-style:dashed}
+.job.next .link{color:var(--white)}
+
+.proj{display:grid;grid-template-columns:5fr 6fr auto;gap:32px;padding:34px 0;border-top:1px solid var(--rule);text-decoration:none;align-items:start}
+.proj:first-of-type{border-top:1px solid var(--navy)}
+.proj:hover h3{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.proj p{color:var(--steel);font-size:16px}
+.proj .arrow{font-size:24px;line-height:1.2;color:var(--navy);transition:transform .2s}
+.proj:hover .arrow{transform:translate(3px,-3px)}
+
+.record{display:grid;grid-template-columns:6fr 5fr;gap:0 clamp(40px,7vw,120px);background:var(--mist)}
+.record h2{font-size:clamp(30px,2.8vw,42px);margin-bottom:30px}
+.deg{border-top:1px solid var(--navy);padding:20px 0 26px}
+.deg p{font-size:15.5px;color:var(--steel);margin-top:4px}
+.boards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.boards img{aspect-ratio:3/4;object-fit:cover;width:100%;border:8px solid var(--white)}
+.boards figcaption{margin-top:10px}
+.letters{margin-top:22px;border-top:1px solid var(--navy)}
+.letters a{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:15.5px}
+.letters a:hover span:first-child{text-decoration:underline;text-underline-offset:5px}
+.letters .label{color:var(--steel)}
+
+.contact{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:end}
+.contact h2{font-size:clamp(40px,4.8vw,76px)}
+.contact p{margin-top:22px;max-width:32em;color:var(--steel)}
+.contact .ways{border-top:1px solid var(--navy)}
+.contact .ways a{display:block;padding:18px 0;border-bottom:1px solid var(--rule);text-decoration:none;overflow-wrap:anywhere;font:500 clamp(19px,1.7vw,25px)/1.35 var(--serif);color:var(--navy)}
+.contact .ways a .label{display:block;color:var(--steel);margin-bottom:4px}
+.contact .ways a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+footer{background:var(--navy);color:var(--silver);padding:48px var(--pad);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:13.5px}
+footer img{height:84px;width:auto}
+
+@media (max-width:1100px){.top nav a:not(.btn){display:none}}
+@media (max-width:900px){
+  html{scroll-padding-top:72px}
+  body{font-size:16.5px}
+  .top{padding:9px 18px;gap:12px}
+  .brand img{height:44px}
+  .brand{gap:10px}
+  .brand span{padding-left:10px;font-size:10.5px;letter-spacing:.09em;max-width:14em}
+  .brand small{display:none}
+  .top nav a.btn{padding:10px 14px;font-size:13px}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero h1{font-size:clamp(38px,10.6vw,66px)}
+  .hero figure{min-height:0;aspect-ratio:4/4.4}
+  .strip{grid-template-columns:1fr 1fr;padding:0}
+  .strip div,.strip div:first-child{padding:18px 20px;border-left:0;border-bottom:1px solid var(--rule)}
+  .strip div:nth-child(even){border-left:1px solid var(--rule)}
+  .strip dd{font-size:16.5px}
+  .profile,.field-head,.proof-head,.record,.contact{grid-template-columns:1fr;gap:36px}
+  .work table,.work tbody,.work tr,.work th,.work td{display:block;width:100%}
+  .work tr{padding:24px 0}
+  .work th,.work td,.work td.t{padding:0;width:100%}
+  .work td{margin-top:10px}
+  .shots{gap:30px 14px}
+  .s1,.s2,.s5,.s6{grid-column:1/13}
+  .s3,.s4{grid-column:span 6}
+  .s5 img,.s6 img{aspect-ratio:16/11}
+  .fibre{left:6px}
+  .job{grid-template-columns:1fr;padding-left:34px;padding-bottom:50px}
+  .job .when{text-align:left;padding:0}
+  .job .body{padding:10px 0 0}
+  .job .body::before{left:0;top:6px}
+  .job.next .body{margin:12px 0 0;padding:20px}
+  .job.next .body::before{top:6px}
+  .proj{grid-template-columns:1fr auto;gap:12px}
+  .proj p{grid-column:1/-1;grid-row:2}
+  .record{gap:64px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fibre i{transform:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top">
+    <img src="assets/logo-color.png" alt="SAPM monogram" width="874" height="722">
+    <span>Shahid Al Parvez Malik<small>IT Infrastructure &amp; Service Delivery</small></span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#work">Expertise</a><a href="#field">On site</a><a href="#career">Career</a><a href="#projects">Projects</a>
+    <a class="btn" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="hero-copy">
+    <img class="mark" src="assets/logo-reversed.png" alt="">
+    <h1>Dependable IT for <span style="white-space:nowrap">mission-critical</span> projects.</h1>
+    <p class="role">Shahid Al Parvez Malik<br>Senior IT Infrastructure &amp; Service Delivery Manager</p>
+    <p class="intro">20+ years of IT experience. Currently Chief IT Specialist on the Rooppur Nuclear Power Plant Construction Project in Bangladesh.</p>
+    <div class="actions"><a class="btn" href="#contact">Get in touch</a><a class="link" href="#career">View career record</a></div>
+  </div>
+  <figure><img src="assets/profile.webp" alt="Portrait of Shahid Al Parvez Malik" width="1182" height="1330"></figure>
+</div>
+
+<dl class="strip">
+  <div><dt class="label">Current role</dt><dd>Chief IT Specialist, since Nov 2024</dd></div>
+  <div><dt class="label">Project site</dt><dd>Rooppur NPP, Bangladesh</dd></div>
+  <div><dt class="label">International experience</dt><dd>Ukraine, UK, Bangladesh, Canada</dd></div>
+  <div><dt class="label">Availability</dt><dd>Open to relocating to Europe</dd></div>
+</dl>
+
+<section class="profile">
+  <div class="text">
+    <h2>Hands-on with the infrastructure. Accountable for the service.</h2>
+    <p class="lead">I run enterprise infrastructure and day-to-day IT operations in a complex, mission-critical international project environment.</p>
+    <p>That covers the service desk and ITSM, incidents and requests, Windows Server and Active Directory, network infrastructure, IT assets, procurement and supplier coordination.</p>
+    <p>I am open to senior infrastructure, IT operations and service delivery roles across Europe, particularly Ireland, Germany, the Netherlands, Finland and Poland, including employer-sponsored relocation.</p>
+  </div>
+  <figure class="side">
+    <img loading="lazy" src="assets/rnpp-fiber-optic-repair-emergency-2026-08-24-04.webp" alt="Shahid Al Parvez Malik with two colleagues beside the cooling towers at Rooppur">
+    <figcaption>24 August 2026. Fibre-optic repair after an emergency situation, Rooppur.</figcaption>
+  </figure>
+</section>
+
+<section class="work" id="work">
+  <h2>Areas of responsibility</h2>
+  <table>
+    <tr><th scope="row">IT infrastructure</th><td>Enterprise infrastructure from the server room to the cable in the ground.</td><td class="t">Windows Server · Active Directory · VMware · Citrix · LAN/WAN · Wi-Fi · Fibre · Structured cabling</td></tr>
+    <tr><th scope="row">Operations &amp; ITSM</th><td>Ticket-based service delivery that keeps users working and issues moving to resolution.</td><td class="t">Service desk · Incidents · Requests · Access · Troubleshooting · Continuity</td></tr>
+    <tr><th scope="row">Network &amp; security</th><td>Design, implementation and troubleshooting, with identity and access control.</td><td class="t">Cisco · MikroTik · TCP/IP · DHCP · DNS · Wireshark</td></tr>
+    <tr><th scope="row">Procurement &amp; vendors</th><td>From technical specification to supplier clarification to implementation support.</td><td class="t">Requirements · Specifications · Vendor coordination · IT assets</td></tr>
+    <tr><th scope="row">Systems &amp; applications</th><td>Business systems administration, application support and user training.</td><td class="t">Windows · 1C:Enterprise · VoIP · SIP · Asterisk · MPLS</td></tr>
+    <tr><th scope="row">AI &amp; automation</th><td>Practical development in automation and analytics for IT operations, with human oversight.</td><td class="t">Python · Power BI · Data analytics</td></tr>
+  </table>
+</section>
+
+<section class="field" id="field">
+  <div class="field-head">
+    <h2>On site at Rooppur</h2>
+    <p>Photographs from the roles on this page: server rooms, night repairs, supplier agreements and survey teams.</p>
+  </div>
+  <div class="shots">
+    <figure class="s1"><img loading="lazy" src="assets/rnpp-server-room-infrastructure-discussion-02.webp" alt="Four colleagues standing between server racks"><figcaption><b>01</b><span>Server-room infrastructure discussion, Rooppur</span></figcaption></figure>
+    <figure class="s2"><img loading="lazy" src="assets/rnpp-fiber-optic-repair-emergency-2026-08-23-01.webp" alt="Shahid in a hard hat next to damaged overhead cables"><figcaption><b>02</b><span>23 Aug 2026 · Damaged fibre run, emergency repair</span></figcaption></figure>
+    <figure class="s3"><img loading="lazy" src="assets/rnpp-it-infrastructure-workplace-2025-09-11-02.webp" alt="Shahid working at two monitors in the IT office"><figcaption><b>03</b><span>11 Sep 2025 · IT operations desk</span></figcaption></figure>
+    <figure class="s4"><img loading="lazy" src="assets/rnpp-fiber-optic-repair-supervision-2019-08-26.webp" alt="Night-time fibre repair beside a work vehicle"><figcaption><b>04</b><span>26 Aug 2019 · Night fibre repair supervision, Green City, Rooppur</span></figcaption></figure>
+    <figure class="s5"><img loading="lazy" src="assets/rnpp-drone-survey-team.webp" alt="Survey team outdoors holding a drone"><figcaption><b>05</b><span>Drone-assisted site survey for emergency route planning, with project stakeholders and local authorities</span></figcaption></figure>
+    <figure class="s6"><img loading="lazy" src="assets/rnpp-grameenphone-service-agreement-vendor-management.webp" alt="A service agreement being signed at a desk"><figcaption><b>06</b><span>Grameenphone service agreement, vendor management</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="career" id="career">
+  <h2>From Kyiv to Rooppur</h2>
+  <div class="line" id="line">
+    <div class="fibre" aria-hidden="true"><i></i></div>
+    <article class="job small">
+      <div class="when"><span class="label">1992 – 1998</span><div class="where">Kyiv</div></div>
+      <div class="body"><h3>Bachelor's and Master's in Computer Engineering</h3><div class="org">National Technical University of Ukraine “Kyiv Polytechnic Institute”</div></div>
+    </article>
+    <article class="job small">
+      <div class="when"><span class="label">1998 – 2005</span><div class="where">Kyiv</div></div>
+      <div class="body"><h3>Store &amp; Warehouse Manager</h3><div class="org">Sardar Grocery Chain</div><p>Ran store and warehouse operations, and supported the business systems behind them, including 1C:Enterprise and POS.</p></div>
+    </article>
+    <article class="job">
+      <div class="when"><span class="label">2005 – 2012</span><div class="where">London</div></div>
+      <div class="body"><h3>Director</h3><div class="org">IP Traffic Xchange Limited</div><p>Managed telecoms and IT operations: VoIP core switching, SIP, Asterisk, MPLS, servers, IP networking and billing systems.</p></div>
+    </article>
+    <article class="job">
+      <div class="when"><span class="label">2012 – 2018</span><div class="where">Jashore</div></div>
+      <div class="body"><h3>Superintendent</h3><div class="org">Advance Institute of Technology</div><p>Managed institutional IT systems and computer facilities, built web systems and trained users.</p></div>
+    </article>
+    <article class="job small">
+      <div class="when"><span class="label">2018 – 2019</span><div class="where">Dinajpur</div></div>
+      <div class="body"><h3>Interpreter, English · Russian · Bengali</h3><div class="org">Germania Corporation (MGMCL site), then JSC AtomStroyExport (May–Jul 2019)</div></div>
+    </article>
+    <article class="job">
+      <div class="when"><span class="label">2019 – 2023</span><div class="where">Rooppur</div></div>
+      <div class="body"><h3>IT Specialist to Chief IT Specialist</h3><div class="org">JSC AtomStroyExport · Rooppur NPP Construction Project</div><p>1st Category, then Main, then Chief IT Specialist. Led infrastructure, networks, cybersecurity and end-user support, plus fibre and copper cabling, CCTV, access control and VoIP.</p></div>
+    </article>
+    <article class="job small">
+      <div class="when"><span class="label">Mar – Oct 2024</span><div class="where">Ontario</div></div>
+      <div class="body"><h3>Industrial Butcher (non-IT role)</h3><div class="org">Sofina Foods, Burlington, Canada</div><p>Worked in a structured, multicultural production environment during the transition back to IT.</p></div>
+    </article>
+    <article class="job">
+      <div class="when"><span class="label">Nov 2024 – now</span><div class="where">Rooppur</div></div>
+      <div class="body"><h3>Chief IT Specialist</h3><div class="org">JSC AtomStroyExport · Rooppur NPP Construction Project</div><p>Leads enterprise infrastructure and daily IT operations: ITSM, Windows Server, Active Directory, VMware, Citrix, Cisco and MikroTik networks, fibre, procurement and vendors.</p></div>
+    </article>
+    <article class="job next">
+      <div class="when"><span class="label">Next step</span><div class="where">Europe</div></div>
+      <div class="body"><h3>Senior infrastructure or service delivery role</h3><div class="org">Ireland · Germany · Netherlands · Finland · Poland</div><a class="link" href="#contact">Start a conversation →</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="proof" id="projects">
+  <div class="proof-head">
+    <h2>Proof of work</h2>
+    <p>Three proof-of-concept projects built on synthetic or sample data. They are portfolio evidence, not production deployments.</p>
+  </div>
+  <a class="proj" href="https://shahidalparvezmalik.com/projects/it-operations-dashboard/" target="_blank" rel="noopener">
+    <h3>IT Operations Dashboard</h3><p>1,200 synthetic incidents, examined for SLA compliance, MTTR, first-contact resolution and reopen rate. Power BI and Python.</p><span class="arrow" aria-hidden="true">↗</span></a>
+  <a class="proj" href="https://shahidalparvezmalik.com/projects/ai-assisted-it-service-desk/" target="_blank" rel="noopener">
+    <h3>AI-Assisted IT Service Desk</h3><p>Ticket classification, priority and SLA recommendations and confidence scoring, with a human approval gate.</p><span class="arrow" aria-hidden="true">↗</span></a>
+  <a class="proj" href="https://shahidalparvezmalik.com/projects/infrastructure-health-check/" target="_blank" rel="noopener">
+    <h3>Infrastructure Health Check</h3><p>Read-only diagnostics for disk, network, DNS and services, turned into risk levels and recommended actions.</p><span class="arrow" aria-hidden="true">↗</span></a>
+</section>
+
+<section class="record">
+  <div>
+    <h2>Qualifications</h2>
+    <div class="deg"><h3>Master of Computer Engineering</h3><p>Kyiv Polytechnic Institute, 1996–1998. Documented as comparable to an Irish NFQ Level 9 Master's Degree.</p></div>
+    <div class="deg"><h3>Bachelor of Computer Engineering</h3><p>Kyiv Polytechnic Institute, 1992–1996. Documented as comparable to an Irish NFQ Level 8 Bachelor's Degree.</p></div>
+    <div class="letters">
+      <a href="https://shahidalparvezmalik.com/assets/recommendations/Recommendation_Zimovets_ASE.pdf" target="_blank" rel="noopener"><span>Recommendation: Dmitry Zimovets, AtomStroyExport</span><span class="label">PDF</span></a>
+      <a href="https://shahidalparvezmalik.com/assets/recommendations/Recommendation-ASE-Gertsog.pdf" target="_blank" rel="noopener"><span>Recommendation: Andrey Gertsog, AtomStroyExport</span><span class="label">PDF</span></a>
+      <a href="https://shahidalparvezmalik.com/assets/recommendations/Recommendation-AIT.pdf" target="_blank" rel="noopener"><span>Recommendation: Advance Institute of Technology</span><span class="label">PDF</span></a>
+      <a href="https://shahidalparvezmalik.com/assets/recommendations/Recommendation-IPTX.pdf" target="_blank" rel="noopener"><span>Recommendation: IP Traffic Xchange, London</span><span class="label">PDF</span></a>
+    </div>
+  </div>
+  <div>
+    <h2>Employee of the Year, twice</h2>
+    <div class="boards">
+      <figure><img loading="lazy" src="assets/rnpp-employee-of-the-year-2021.webp" alt="Honour board, 2021"><figcaption>2021 · Honour board</figcaption></figure>
+      <figure><img loading="lazy" src="assets/rnpp-employee-of-the-year-2022.webp" alt="Honour board, 2022"><figcaption>2022 · Honour board</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div>
+    <h2>Let’s connect professionally</h2>
+    <p>For senior IT infrastructure, IT operations, service delivery and ITSM opportunities.</p>
+  </div>
+  <div class="ways">
+    <a href="mailto:contact@shahidalparvezmalik.com"><span class="label">Email</span>contact<wbr>@shahidalparvez<wbr>malik.com</a>
+    <a href="https://www.linkedin.com/in/shahidalparvezmalik/" target="_blank" rel="noopener"><span class="label">LinkedIn</span>in/shahidalparvezmalik</a>
+    <a href="https://github.com/shahidalparvezmalik" target="_blank" rel="noopener"><span class="label">GitHub</span>shahidalparvezmalik</a>
+  </div>
+</section>
+</main>
+
+<footer><img src="assets/logo-reversed.png" alt="SAPM monogram"><span>© 2026 Shahid Al Parvez Malik · IT Operations · ITSM · Infrastructure · AI &amp; Automation</span></footer>
+
+<script>
+// Signature move: the fibre line lights up as you read the career.
+(function(){
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelectorAll(".job").forEach(j => j.classList.add("lit")); return;
+  }
+  const line = document.getElementById("line"), fill = line.querySelector(".fibre i"), jobs = [...line.querySelectorAll(".job")];
+  function draw(){
+    const r = line.getBoundingClientRect(), head = innerHeight * .62;
+    const atEnd = scrollY + innerHeight >= document.documentElement.scrollHeight - 4;
+    const p = atEnd ? 1 : Math.min(1, Math.max(0, (head - r.top) / r.height));
+    fill.style.setProperty("--p", p);
+    jobs.forEach(j => j.classList.toggle("lit", j.offsetTop <= p * r.height + 4));
+  }
+  addEventListener("scroll", draw, {passive:true}); addEventListener("resize", draw); draw();
+})();
+</script>
+</body>
+</html>
